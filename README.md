@@ -5,9 +5,9 @@
 [![Firefox Add-ons](https://img.shields.io/badge/Firefox-Add--ons-FF7139?logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/firefox/addon/adsilence/)
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-success)](#manifest-v3-ad-blocker-without-webrequest)
 
-**AdSilence** is a free, open-source **ad blocker**, **tracker blocker**, **pop-up blocker** and **cookie banner blocker** for **Google Chrome**, **Mozilla Firefox**, **Brave**, **Opera**, **Vivaldi** and **Microsoft Edge**. It blocks ads, trackers, pop-ups, malware domains and cookie consent pop-ups out of the box — no account, no setup, no "acceptable ads".
+**AdSilence** is a free, open-source **ad blocker**, **tracker blocker**, **pop-up blocker** and **cookie banner blocker** for **Google Chrome**, **Mozilla Firefox**, **Brave** and **Vivaldi**. It blocks ads, trackers, pop-ups, malware domains and cookie consent pop-ups out of the box — no account, no setup, no "acceptable ads".
 
-Built for **Manifest V3** from day one: AdSilence does **not** request the `webRequest` permission. The browser applies the blocking rules itself through `declarativeNetRequest`, so your browsing history never passes through us. A privacy-first **uBlock Origin alternative for Chrome** after the Manifest V3 switch.
+Built for **Manifest V3** from day one: AdSilence does **not** request the `webRequest` permission. The browser applies the blocking rules itself through `declarativeNetRequest`, so your browsing history never passes through us.
 
 This repository contains the complete source code of the browser extension, version 1.0.4, under the **GNU GPL v3**.
 
@@ -41,7 +41,7 @@ This repository contains the complete source code of the browser extension, vers
 | Browser | Where |
 |---|---|
 | Google Chrome (121+) | [Chrome Web Store](https://chromewebstore.google.com/detail/aapplploeajcbogegjgnnfgapdjjmoin) |
-| Brave, Opera, Vivaldi, Microsoft Edge | [Chrome Web Store](https://chromewebstore.google.com/detail/aapplploeajcbogegjgnnfgapdjjmoin) — all Chromium browsers install from there |
+| Brave, Vivaldi | [Chrome Web Store](https://chromewebstore.google.com/detail/aapplploeajcbogegjgnnfgapdjjmoin) — all Chromium browsers install from there |
 | Mozilla Firefox (140+) & Firefox for Android (142+) | [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/adsilence/) |
 
 ## Manifest V3 ad blocker without webRequest
@@ -72,9 +72,6 @@ Yes. Blocking ads, trackers, pop-ups, malware and cookie banners is free, withou
 **Does AdSilence work with Manifest V3?**
 Yes. It was built for Manifest V3 from the start and uses `declarativeNetRequest` in Chrome and Firefox.
 
-**Is AdSilence a uBlock Origin alternative?**
-For Chrome users who lost uBlock Origin after the Manifest V3 switch: yes. AdSilence uses uBlock Origin's own filter lists and scriptlets, and many more lists are switched on by default.
-
 **Does AdSilence block YouTube ads?**
 Yes, using uBlock Origin's YouTube filters and scriptlets. YouTube changes its anti-adblock measures often; fixes arrive with extension updates.
 
@@ -104,4 +101,4 @@ The server behind adsilence.net (accounts, payment, list updates) is not part of
 
 ---
 
-**Keywords:** ad blocker · adblocker · adblock · free ad blocker · open source ad blocker · Chrome ad blocker · Firefox ad blocker · Manifest V3 ad blocker · MV3 · declarativeNetRequest · uBlock Origin alternative · YouTube ad blocker · pop-up blocker · popup blocker · tracker blocker · anti-tracking · privacy extension · cookie banner blocker · cookie consent · GDPR · malware blocker · malvertising · phishing protection · fingerprint protection · browser fingerprinting · EasyList · EasyPrivacy · filter lists · Brave · Opera · Vivaldi · Edge · Werbeblocker · bloqueur de pub · bloqueador de anuncios
+**Keywords:** ad blocker · adblocker · adblock · free ad blocker · open source ad blocker · Chrome ad blocker · Firefox ad blocker · Manifest V3 ad blocker · MV3 · declarativeNetRequest · YouTube ad blocker · pop-up blocker · popup blocker · tracker blocker · anti-tracking · privacy extension · cookie banner blocker · cookie consent · GDPR · malware blocker · malvertising · phishing protection · fingerprint protection · browser fingerprinting · EasyList · EasyPrivacy · filter lists · Brave · Vivaldi · Werbeblocker · bloqueur de pub · bloqueador de anuncios
